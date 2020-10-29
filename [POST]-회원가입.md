@@ -88,16 +88,7 @@
 }
 ```
 
-2. 이메일 중복
-```javascript
-{
-    "status": 600,
-    "success": false,
-    "message": "이미 사용중인 아이디입니다."
-}
-```
-
-3. DB 오류
+2. DB 오류
 
 ```javascript
 {
@@ -107,7 +98,7 @@
 }
 ```
 
-4. 서버 에러
+3. 서버 에러
 
 ```javascript
 {
